@@ -23,7 +23,7 @@ export default function LogInPage() {
         <h2 className="text-3xl font-bold mb-2 text-center" style={{ color: FOREST_GREEN }}>
           Log In
         </h2>
-        <p className="text-gray-600 mb-6 text-center">Access your AgriForecast dashboard</p>
+        <p className="text-gray-600 mb-6 text-center">Access your Laywan dashboard</p>
         <form className="w-full flex flex-col gap-4" onSubmit={handleSubmit}>
           <input
             type="email"

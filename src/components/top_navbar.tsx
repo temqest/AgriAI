@@ -20,7 +20,7 @@ export default function TopNavbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
         {/* Logo */}
         <div className="flex items-center">
-          <span className="text-2xl font-extrabold" style={{color: FOREST_GREEN}}>AgriAI</span>
+          <span className="text-2xl font-extrabold" style={{color: FOREST_GREEN}}>LAYWAN</span>
         </div>
         {/* Navigation Links */}
         <div className="hidden md:flex space-x-8">

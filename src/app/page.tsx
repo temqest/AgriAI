@@ -24,7 +24,7 @@ export default function HomePage() {
           </div>
           <div className="relative z-10 max-w-2xl text-center mx-auto">
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white drop-shadow-lg mb-4" style={{textShadow:'0 2px 8px rgba(34,139,34,0.3)'}}>
-              Grow Smarter with AgriForecast: <span className="block">AI-Powered Crop Planning and Weather Insights</span>
+              Grow Smarter with Laywan: <span className="block">AI-Powered Crop Planning and Weather Insights</span>
             </h1>
             <p className="text-lg sm:text-xl text-green-100 mb-8 font-medium">
               Get barangay-level weather alerts, soil moisture tracking, and planting recommendations—all in one dashboard.
@@ -69,7 +69,7 @@ export default function HomePage() {
                 <Image src="/vercel.svg" alt="Offline Access" width={32} height={32} />
               </div>
               <h3 className="font-semibold text-lg mb-1" style={{color: FOREST_GREEN}}>Offline Access via PWA</h3>
-              <p className="text-gray-600 text-base">Use AgriForecast even without internet.</p>
+              <p className="text-gray-600 text-base">Use Laywan even without internet.</p>
             </div>
           </div>
         </section>
@@ -148,7 +148,7 @@ export default function HomePage() {
                   <span className="text-3xl" role="img" aria-label="Extension Worker">🧑‍💼</span>
                 </div>
                 <div>
-                  <p className="text-lg text-gray-700 mb-1">“AgriForecast helps us give real-time advice to farmers, even in remote barangays.”</p>
+                  <p className="text-lg text-gray-700 mb-1">“Laywan helps us give real-time advice to farmers, even in remote barangays.”</p>
                   <span className="text-sm text-gray-500">— Engr. Liza, Agricultural Extension Worker</span>
                 </div>
               </div>
@@ -205,7 +205,7 @@ export default function HomePage() {
         <footer className="bg-gray-900 text-white py-20 px-4">
           <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
             <div className="text-center md:text-left">
-              <span className="font-bold text-xl" style={{color: FOREST_GREEN}}>AgriForecast</span>
+              <span className="font-bold text-xl" style={{color: FOREST_GREEN}}>Laywan</span>
               <p className="text-gray-400 mt-2 text-sm">Empowering Filipino farmers with AI and real-time guidance.</p>
             </div>
             <nav className="flex flex-wrap gap-4 text-sm justify-center">
@@ -216,7 +216,7 @@ export default function HomePage() {
               <a href="#docs" className="hover:underline">Docs</a>
             </nav>
           </div>
-          <div className="text-center text-gray-500 text-xs mt-6">&copy; 2024 AgriForecast. All rights reserved.</div>
+          <div className="text-center text-gray-500 text-xs mt-6">&copy; 2024 Laywan. All rights reserved.</div>
         </footer>
       </main>
     </>
